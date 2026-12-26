@@ -1,0 +1,12 @@
+:root{
+--bg:#170f1e;--bgr:23 15 30;--bg2:#291c35;--ink:#fff5f2;--mute:#c9b6d3;--line:#4a3760;
+--p:#ff4438;--onp:#170f1e;--a:#58e08f;--ona:#170f1e;--r:14px;
+--disp:Bungee,Impact,sans-serif;--body:Lexend,Arial,sans-serif;--dw:400;--ds:normal;--dc:none;--dt:0;
+--h1:clamp(3rem,14.4vw,9.4rem);--h1b:clamp(3rem,14.4vw,9.4rem);--h1l:.95;--h2:clamp(1.9rem,5vw,3.6rem);--h1d:min(9.4vw,15vh,9rem);--h1bd:min(9.4vw,15vh,9rem);
+--pos:50% 42%;--posm:50% 38%;--foto:none;
+}
+.week,.day-tabs{--days:6}
+.levels i:nth-child(1){--c:#58e08f}
+.levels i:nth-child(2){--c:#ffd24a}
+.levels i:nth-child(3){--c:#ff9a3c}
+.levels i:nth-child(4){--c:#ff4438}
